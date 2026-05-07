@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currency Converter</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <div class="live">
+        🌍 LIVE EXCHANGE RATES
+    </div>
+    <h1>
+        Currency <br>
+        <span>Converter</span>
+    </h1>
+    <p class="sub">
+        Convert between 150+ world currencies in real-time
+    </p>
+    <div class="converter">
+        <div class="row">
+            <!-- FROM -->
+            <div class="box">
+                <label>FROM</label>
+                <div class="select-box">
+                    <select id="fromCurrency"></select>
+                </div>
+                <input type="number" id="amount" class="amount" value="100">
+            </div>
+            <!-- SWAP -->
+            <button class="swap" onclick="swapCurrencies()">⇄</button>
+            <!-- TO -->
+            <div class="box">
+                <label>TO</label>
+                <div class="select-box">
+                    <select id="toCurrency"></select>
+                </div>
+                <input type="text" id="finalAmount" class="amount" readonly>
+            </div>
+        </div>
+        <!-- RESULT -->
+        <div class="result">
+            <h2 id="resultText">0 EUR</h2>
+            <p id="conversionText">
+                100 INR = 0 EUR
+            </p>
+            <div class="rate" id="rateText">
+                1 INR = 0 USD
+            </div>
+        </div>
+    </div>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
